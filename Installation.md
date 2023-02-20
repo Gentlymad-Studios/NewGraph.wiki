@@ -1,4 +1,4 @@
-### Option 1: Using our Package Manager Tools (and automatically resolve git dependencies)
+### Option 1: Using our Package Manager Tools
 1. Open your Package Manager window in Unity
 2. Click on the '+' icon and select 'Add package from git URL...'
 3. Add https://github.com/Gentlymad-Studios/PackageManagerTools.git to install our PackageManagerTools
