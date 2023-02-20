@@ -5,3 +5,5 @@ This project requires:
 1. https://github.com/Gentlymad-Studios/GraphViewBase
 2. OdinSerializer (not inspector) https://github.com/Gentlymad-Studios/OdinSerializer (Original OdinSerializer repository: https://github.com/TeamSirenix/odin-serializer)
 
+Wiki contents:
+[Installation Instructions](https://github.com/Gentlymad-Studios/NewGraph/wiki/Installation)
