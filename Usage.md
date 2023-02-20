@@ -33,3 +33,6 @@ public class AnotherTestNode : INode { // Make sure to implement the INode inter
 }
 ```
 After adding the required attributes and implementing the interface your node should be immidiatley available in the GraphView.
+
+## Creating Utility Nodes
+You can also create editor only utility nodes. See the source code for the [CommentNode](https://github.com/Gentlymad-Studios/NewGraph/blob/main/Editor/Views/Nodes/CommentNode.cs) to learn more about it. 
