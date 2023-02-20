@@ -35,11 +35,11 @@ public class AnotherTestNode : INode { // Make sure to implement the INode inter
 After adding the required attributes and implementing the interface your node should be immediately available in the GraphView.
 
 ## Attributes & Interfaces
-`INode` Interface
+### `INode` Interface
 * Every class that should show up as a node needs to implement the `INode` interface in addition to the `Node` attribute.
 * This interface is completely empty and does not have any additional requirements.
 
-`[Node]`
+### `[Node]`
 * This attribute needs to be added to every class that should show up as a Node in the graph.
 
 The node attribute contains _3 optional_ fields:
@@ -47,17 +47,17 @@ The node attribute contains _3 optional_ fields:
 * **Categories:** Define optional sub categories for the context menu. Format requirements: `"SubCategory/SubSubCategory/"`.
 * **InputPortCapacity:** Define if multiple nodes are allowed to connect to this node. Default: Allow Multiple connections.
 
-`[Output]`
+### `[Output]`
 * This attribute needs to be added to every field that should receive a connectable port.
 * In addition to the `[Output]` attribute every field also requires a `[SerializeReference]` attribute.
 * Commonly you want to add the `[Output]` attribute to every field that should reference another node.
 
-`[PortList]`
+### `[PortList]`
 * This attribute needs to be added to every field that represents a list of connectable ports.
 * In addition to the `[PortList]` attribute every field using this attribute also requires a `[SerializeReference]` attribute.
 * Commonly if you require a list of referenceable nodes, you want to add this list.
 
-`[GraphDisplay]`
+### `[GraphDisplay]`
 * This is an optional property that can be added to any field of a node enabled class.
 * With this you can control how and where this field should be visualized.
 
