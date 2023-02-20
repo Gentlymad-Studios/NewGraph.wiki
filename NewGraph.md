@@ -4,3 +4,4 @@ NewGraph is a general node graph solution for Unity powered by UIToolkit (UIElem
 This project requires:
 1. https://github.com/Gentlymad-Studios/GraphViewBase
 2. OdinSerializer (not inspector) https://github.com/Gentlymad-Studios/OdinSerializer (Original OdinSerializer repository: https://github.com/TeamSirenix/odin-serializer)
+
