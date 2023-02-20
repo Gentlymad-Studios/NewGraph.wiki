@@ -6,6 +6,6 @@ Requirements:
 2. OdinSerializer (not inspector) https://github.com/Gentlymad-Studios/OdinSerializer (Original OdinSerializer repository: https://github.com/TeamSirenix/odin-serializer)
 
 Wiki contents:
-* [Installation Instructions](https://github.com/Gentlymad-Studios/NewGraph/wiki/Installation)
-* [How to Use](https://github.com/Gentlymad-Studios/NewGraph/wiki/Usage)
-* [Notes](https://github.com/Gentlymad-Studios/NewGraph/wiki/Notes)
+* [Installation Instructions](https://github.com/Gentlymad-Studios/NewGraph/wiki/1.-Installation)
+* [How to Use](https://github.com/Gentlymad-Studios/NewGraph/wiki/2.-Usage)
+* [Notes](https://github.com/Gentlymad-Studios/NewGraph/wiki/3.-Notes)
