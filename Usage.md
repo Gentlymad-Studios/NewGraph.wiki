@@ -32,7 +32,38 @@ public class AnotherTestNode : INode { // Make sure to implement the INode inter
     public SpecialData specialData;
 }
 ```
-After adding the required attributes and implementing the interface your node should be immidiatley available in the GraphView.
+After adding the required attributes and implementing the interface your node should be immediately available in the GraphView.
+
+### Attributes & Interfaces
+`INode` Interface
+* Every class that should show up as a node needs to implement the `INode` interface in addition to the `Node` attribute.
+* This interface is completely empty and does not have any additional requirements.
+
+`[Node]`
+* This attribute needs to be added to every class that should show up as a Node in the graph.
+
+The node attribute contains _3 optional_ fields:
+* **Color:** Provide a hex code to tint the node in a custom color. The following format is required: `#RRGGBBAA` (Example: `#ff0000ff` for fully red)
+* **Categories:** Define optional sub categories for the context menu. Format requirements: `"SubCategory/SubSubCategory/"`.
+* **InputPortCapacity:** Define if multiple nodes are allowed to connect to this node. Default: Allow Multiple connections.
+
+`[Output]`
+* This attribute needs to be added to every field that should receive a connectable port.
+* In addition to the `[Output]` attribute every field also requires a `[SerializeReference]` attribute.
+* Commonly you want to add the `[Output]` attribute to every field that should reference another node.
+
+`[PortList]`
+* This attribute needs to be added to every field that represents a list of connectable ports.
+* In addition to the `[PortList]` attribute every field using this attribute also requires a `[SerializeReference]` attribute.
+* Commonly if you require a list of referenceable nodes, you want to add this list.
+
+`[GraphDisplay]`
+* This is an optional property that can be added to any field of a node enabled class.
+* With this you can control how and where this field should be visualized.
+
+You can provide _2 fields_:
+* **DisplayType:** Control how and where this field should be visualized. Possible values: `Hide`, `Inspector`, `NodeView`, `BothViews`
+* **Editability:** Control where the field is editability. Possible values: `None`, `Inspector`, `NodeView`, `BothViews`
 
 ## Creating Utility Nodes
 You can also create editor only utility nodes. See the source code for the [CommentNode](https://github.com/Gentlymad-Studios/NewGraph/blob/main/Editor/Views/Nodes/CommentNode.cs) to learn more about it. 
