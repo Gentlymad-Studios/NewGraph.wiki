@@ -66,4 +66,43 @@ You can provide _2 fields_:
 * **Editability:** Control where the field is editability. Possible values: `None`, `Inspector`, `NodeView`, `BothViews`
 
 ## Creating Utility Nodes
-You can also create editor only utility nodes. See the source code for the [CommentNode](https://github.com/Gentlymad-Studios/NewGraph/blob/main/Editor/Views/Nodes/CommentNode.cs) to learn more about it. 
+You can also create editor only utility nodes. Utility nodes are meant to be editor only nodes and are stripped away in on runtime. They allow you to do pretty much anything, including operating on custom data, custom UI and custom logic.
+
+### Creation Process
+
+1. To create a Utility Node you need to make sure you are in an Editor only environment by either using the _Editor magic folder_ or an _editor only assembly definition file_.
+2. A class that should become a UtilityNode needs to implement `INode` & `IUtilityNode` interfaces.
+
+### Example
+```c#
+using UnityEngine.UIElements;
+
+namespace NewGraph {
+    [Node("#00000001")]
+    public class CommentNode : INode, IUtilityNode { // To create UtilityNode you'll need to implement the IUtilityNode interface in addition to INode
+
+        // Should a menu for the inspector be created?
+        public bool CreateInspectorUI() => false;
+        
+        // Should a UI for the name property be shown?
+        public bool CreateNameUI() => true;
+
+        // Initialization method where you can define any custom menu creation logic
+        // Here you'll be provided with the controller object of this node which allows you to access any data.
+        public void Initialize(NodeController nodeController) {
+            
+            NodeView nodeView = nodeController.nodeView;
+
+            // we need auto resizing, so the comment node expands to the full width of the provided text...
+            nodeView.style.width = StyleKeyword.Auto;
+            nodeView.AddToClassList(nameof(CommentNode));
+
+            // comment node is a very special snowflake... :D
+            // So: We completely remove all the default ui
+            nodeView.ExtensionContainer.RemoveFromHierarchy();
+            nodeView.InputContainer.RemoveFromHierarchy();
+            nodeView.OutputContainer.RemoveFromHierarchy();
+        }
+    }
+}
+```
