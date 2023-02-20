@@ -8,3 +8,4 @@ Requirements:
 Wiki contents:
 * [Installation Instructions](https://github.com/Gentlymad-Studios/NewGraph/wiki/Installation)
 * [How to Use](https://github.com/Gentlymad-Studios/NewGraph/wiki/Usage)
+* [Notes](https://github.com/Gentlymad-Studios/NewGraph/wiki/Notes)
