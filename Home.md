@@ -8,6 +8,7 @@ This is planned to receive long term support as it is an integral part of our in
 2. https://github.com/Gentlymad-Studios/OdinSerializer (Original OdinSerializer repository: https://github.com/TeamSirenix/odin-serializer)
 
 ### Features:
+* `WYSIWYG.` A port connecting to a node in the graph is a `real reference` to the object in your `graph .asset`
 * Good performance even with many nodes as this is built upon  the new retained `UIToolkit` UI system.
 * build visual data oriented networks based on your custom `[Serializable]` data classes simply by `adding attributes`.
 * `Fully serialized dynamic lists` of ports with the [`[PortList]`](https://github.com/Gentlymad-Studios/NewGraph/wiki/2.-Usage#portlist) attribute.
