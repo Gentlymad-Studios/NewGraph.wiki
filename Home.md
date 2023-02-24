@@ -3,11 +3,11 @@ NewGraph is a data-oriented node graph solution for **Unity** powered by **UIToo
 
 This is planned to receive long term support as it is an integral part of our internal suite of tools at Gentlymad Studios.
 
-### Requirements:
+### Requirements
 1. https://github.com/Gentlymad-Studios/GraphViewBase
 2. https://github.com/Gentlymad-Studios/OdinSerializer (Original OdinSerializer repository: https://github.com/TeamSirenix/odin-serializer)
 
-### Features:
+### Features
 * `WYSIWYG.` A port connecting to a node in the graph is a `real reference` to the object in your `graph .asset`
 * Good performance even with many nodes as this is built upon  the new retained `UIToolkit` UI system.
 * create visual data oriented networks based on your custom `[Serializable]` data classes simply by `adding attributes`.
@@ -21,7 +21,7 @@ This is planned to receive long term support as it is an integral part of our in
 * `No reliance` on the now deprecated `Experimental.GraphView`. Everything was written from scratch or is based on maintainable code.
 * `Keyboard shortcuts`, a `searchable context menu`, default UtilityNodes like [`CommentNode`](https://github.com/Gentlymad-Studios/NewGraph/wiki/2.-Usage#groupcommentnode), [`GroupCommentNode`](https://github.com/Gentlymad-Studios/NewGraph/wiki/2.-Usage#groupcommentnode), a extensively commented code base and more...
 
-### Wiki contents:
+### Wiki contents
 * [Installation](https://github.com/Gentlymad-Studios/NewGraph/wiki/1.-Installation)
 * [How to Use](https://github.com/Gentlymad-Studios/NewGraph/wiki/2.-Usage)
 * [Notes](https://github.com/Gentlymad-Studios/NewGraph/wiki/3.-Notes)
