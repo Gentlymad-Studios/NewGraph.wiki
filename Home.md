@@ -14,9 +14,12 @@ _This is planned to receive long term support as it is an integral part of our i
 * [How to Use](https://github.com/Gentlymad-Studios/NewGraph/wiki/2.-Usage)
 * [Notes](https://github.com/Gentlymad-Studios/NewGraph/wiki/3.-Notes)
 
+### Changelog
+See the [Changelog](https://github.com/Gentlymad-Studios/NewGraph/blob/main/CHANGELOG.md) for current updates!
+
 ### Requirements
-1. https://github.com/Gentlymad-Studios/GraphViewBase
-2. https://github.com/Gentlymad-Studios/OdinSerializer (Original OdinSerializer repository: https://github.com/TeamSirenix/odin-serializer)
+1. [GraphViewBase](https://github.com/Gentlymad-Studios/GraphViewBase)
+2. [OdinSerializer](https://github.com/Gentlymad-Studios/OdinSerializer) (Original OdinSerializer repository: https://github.com/TeamSirenix/odin-serializer)
 3. This project requires ![Requirement](https://img.shields.io/badge/-Unity%202022.2-yellow) or later as the Unity version.
 
 ### Features
