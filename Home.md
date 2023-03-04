@@ -10,9 +10,9 @@ NewGraph is a data-oriented node graph solution for **Unity** powered by **UIToo
 _This is planned to receive long term support as it is an integral part of our internal suite of tools at Gentlymad Studios._
 
 ### Outline  🏠
-* [Installation](https://github.com/Gentlymad-Studios/NewGraph/wiki/1.-Installation)
-* [How to Use](https://github.com/Gentlymad-Studios/NewGraph/wiki/2.-Usage)
-* [Notes](https://github.com/Gentlymad-Studios/NewGraph/wiki/3.-Notes)
+* [Installation](https://github.com/Gentlymad-Studios/NewGraph/wiki/1.-Installation-%F0%9F%8E%AF)
+* [How to Use](https://github.com/Gentlymad-Studios/NewGraph/wiki/2.-Usage-%F0%9F%91%88)
+* [Notes](https://github.com/Gentlymad-Studios/NewGraph/wiki/3.-Notes-%F0%9F%95%B5)
 
 ### Changelog 📢
 See the [Changelog](https://github.com/Gentlymad-Studios/NewGraph/blob/main/CHANGELOG.md) for current updates!
