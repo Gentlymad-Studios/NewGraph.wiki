@@ -26,7 +26,7 @@ See the [Changelog](https://github.com/Gentlymad-Studios/NewGraph/blob/main/CHAN
 * `WYSIWYG.` A port connecting to a node in the graph is a `real reference` to the object in your `graph .asset`
 * Good performance even with many nodes as this is built upon  the new retained `UIToolkit` UI system.
 * create visual data oriented networks based on your custom `[Serializable]` data classes simply by `adding attributes`.
-* `Fully serialized dynamic lists` of ports with the [`[PortList]`](https://github.com/Gentlymad-Studios/NewGraph/wiki/2.-Usage#portlist) attribute.
+* `Fully serialized dynamic lists` of ports with the [`[PortList]`](https://github.com/Gentlymad-Studios/NewGraph/wiki/2.-Usage-%F0%9F%91%88#portlist) attribute.
 * Customize data visualization with [`[GraphDisplay]`](https://github.com/Gentlymad-Studios/NewGraph/wiki/2.-Usage#graphdisplay): Display a field inside the graph, side inspector or both views.
 * Full support of Unity's native `Undo/Redo` stack.
 * Support for `Utility Nodes` that can be created to help organize your specific graph business.
